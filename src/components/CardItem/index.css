@@ -1,0 +1,28 @@
+/* src/components/CardItem/index.css */
+
+.card {
+  background-color: #ffffff;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  color: #171f46;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.card-description {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.card-image {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-top: 10px;
+}
